@@ -1,6 +1,6 @@
-# Lantern Lode
+# Gold Dig: Before Dark
 
-A gold mining game for Android. Free, no ads, nothing to buy.
+A gold mining game for Android, first called Lantern Lode. Free, no ads, nothing to buy.
 
 **[Download the newest version](https://github.com/JeJo8/lantern-lode-releases/releases/latest/download/LanternLode.apk)**
 
